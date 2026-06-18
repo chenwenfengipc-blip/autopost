@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Process -Id \\(Get-NetTCPConnection -LocalPort 8000 -ErrorAction SilentlyContinue\\).OwningProcess -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue; Start-Sleep -Seconds 2)",
+      "Bash(rm -f \"c:/Project/Others/Autopost/backend/data/instagram_session.json\")",
+      "Bash(curl -s http://127.0.0.1:8000/api/settings/instagram/status)",
+      "Bash(python -c ' *)",
+      "Bash(curl -s http://127.0.0.1:8000/api/jobs?limit=2)"
+    ]
+  }
+}

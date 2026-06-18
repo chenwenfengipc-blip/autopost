@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Data files (runtime state)
+backend/data/*.json
+backend/data/*.jsonl
+!backend/data/.gitkeep
+
+# Storage (media files)
+backend/storage/originals/*
+backend/storage/processed/*
+backend/storage/audio/*
+!backend/storage/originals/.gitkeep
+!backend/storage/processed/.gitkeep
+!backend/storage/audio/.gitkeep
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

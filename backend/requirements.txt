@@ -1,0 +1,15 @@
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+apscheduler>=3.10.0
+yt-dlp>=2024.1.0
+instagrapi>=2.0.0
+aiofiles>=23.0.0
+python-multipart>=0.0.5
+selenium>=4.20.0
+webdriver-manager>=4.0.0
+# Pillow: instagrapi requires 12.x, moviepy requires >=9.2 (no upper bound on git master)
+pillow>=12.0.0
+# moviepy from git (avoids pillow<12 constraint on PyPI release)
+git+https://github.com/Zulko/moviepy.git
